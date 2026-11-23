@@ -1396,6 +1396,8 @@ public struct CGLineStyle : Codable, Equatable, Hashable, RawRepresentable, Send
         .init(lineWidth: width, lineCap: .butt, lineJoin: .miter, miterLimit: 10, dashPhase: 0, dashPattern: pattern)
     }
     
+    static let line01 : CGLineStyle = .create(0.1)
+    static let line05 : CGLineStyle = .create(0.5)
     static let line1 : CGLineStyle = .create(1)
     static let line2 : CGLineStyle = .create(2)
     static let line3 : CGLineStyle = .create(3)
